@@ -23,6 +23,7 @@ I work on infrastructure that needs to be practical, observable, and maintainabl
 #### 🏠 [Homelab](https://hieuseclab.com/homelab)
 * A small Kubernetes environment built around GitOps, service exposure, persistent storage, and observability.
 * Practical experience with Traefik, Gateway API, Longhorn, Prometheus, Grafana, and secrets management in a self-hosted setup.
+* **DevSecOps Exploration Lab:** A self-hosted bare-metal sandbox running on Proxmox, OPNsense, and Wazuh to test security pipeline automation and alert tuning.
 
 ---
 
